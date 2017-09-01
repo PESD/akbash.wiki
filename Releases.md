@@ -29,8 +29,21 @@
 * New Assign Work Locations task
     * New Hire and Transfer workflows now have a new task (right after the ePAR ID task) "Assign Work Locations". During this task, HR will add all physical locations that an employee will be assigned to work. This can be used by MIS to give appropriate rights at the correct campuses. This solves the issue where an employee may be assigned to a district office DAC location (i.e.: Student Services) but in reality works for one of the schools.
     * NOTE: This will only be added to new workflows and will not take effect for current, in-process workflows.
+* Improved Employee Status screen
+    * The employee status screen has been tweaked to add Work Locations, Transfer ePAR, Termination ePAR and Status.
 
 **Known Issues**
+
+* Substitute employees cannot pass the Visions Position task because they have no position
+    * There is no work around at this time. We are working hard to resolve this issue, but the fix did not make it into this version. We will release a mid-sprint hot-fix for this shortly.
+* ePAR updates don't put the username of the user who did the update into the changelog.
+    * We are working on this issue.
+* “Trouble connecting to API” error message
+    * Sometimes the system will time out your login, even if you’ve been actively working in the system.
+    * WORKAROUND: Either close the browser and reopen or log out of Tandem and back in to resolve.
+* Changing the main Workflow filters (My, Active, All, Complete) will sometimes display the wrong option
+    * Sometimes if you click between Workflow options too quickly, the system will display the wrong grid.
+    * WORKAROUND: Please be patient when changing Workflow options. The system has a lot of data it needs to pull down, so it is not instantaneous.
 
 ***
 
