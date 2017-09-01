@@ -13,6 +13,23 @@
 
 **New Features**
 
+* One time import of employees from Visions.
+    * All active employees in Visions have been imported into the system to allow for Transfer and Terminations. They are found in the Employees tab.
+* Transfer Process
+    * Existing employees can be put into a Transfer Process. This process takes a transfer ePAR ID and updates the employee with the new position, from the ePAR. Then work locations can be added. Then any technology accounts can be created and the employee assigned to the correct position in Visions.
+* Termination Process
+    * Existing employees can be put into a Termination Process. This process is very simple. It requires a termination ePAR ID and notifies MIS to shut off all technology accounts.
+* New employee status field
+    * Employees now have a status field. Here are the available statuses and their definition:
+        * *TalentEd New Hire* - A new hire that has been imported from TalentEd but no workflow has been assigned yet.
+        * *In Process* - The employee is currently going through a workflow process.
+        * *Active* - The employee has successfully completed a New Hire or Transfer Process and is an active employee.
+        * *Inactive* - The employee has successfully completed a Termination Process and is no longer an employee of the district.
+        * *Imported from Visions* - A special (and maybe temporary) status for employees who come in during the one time Visions import but haven't been involved in a workflow process. In the future, we may change these statuses to *Active*.
+* New Assign Work Locations task
+    * New Hire and Transfer workflows now have a new task (right after the ePAR ID task) "Assign Work Locations". During this task, HR will add all physical locations that an employee will be assigned to work. This can be used by MIS to give appropriate rights at the correct campuses. This solves the issue where an employee may be assigned to a district office DAC location (i.e.: Student Services) but in reality works for one of the schools.
+    * NOTE: This will only be added to new workflows and will not take effect for current, in-process workflows.
+
 **Known Issues**
 
 ***
