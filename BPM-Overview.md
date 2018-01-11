@@ -12,7 +12,7 @@ A **Task** contains a name, the name of a method to run the task, and the task t
 
 # Workflows, WorkflowActivities, and WorkflowTasks
 
-**Workflow, **WorkflowActivity**, and **WorkflowTask** are basically instances of **Process**, **Activity** and **Task**.
+**Workflow**, **WorkflowActivity**, and **WorkflowTask** are basically instances of **Process**, **Activity** and **Task**.
 
 A Workflow links a **Process** to a **Person**. It also has a status field, a reference to any akjob **Job** objects associated with it, created_by, created_date, completed_by, and completed_date.
 
